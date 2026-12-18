@@ -18,7 +18,7 @@
 | `assets/office-wayfinding.jpg` | 진입로 안내 간판 (실사, 1400×974) |
 | `assets/design-example-a/b/c.jpg` | 주택 외관 이미지 — **실제 시공 사진이 아닌 AI 렌더링** |
 | `assets/emblem.png`, `emblem-gold.png`, `favicon.png` | 엠블럼(원본·금색 단색·파비콘) |
-| `assets/og-hwangso.jpg` | 카카오톡·SNS 공유 이미지 (1200×630) |
+| `assets/og-hwangso-20261218.jpg` | 카카오톡·SNS 공유 이미지 (1200×630) — 12-18 최신 실사 외관 + 전세 3억 5천·110세대 완성 단지 |
 
 ## 로컬에서 보기
 
@@ -39,7 +39,7 @@ python3 -m http.server 8000
 배포 후 꼭 할 일:
 
 - `index.html`의 `og:image`, `twitter:image`를 **절대 주소**로 변경
-  (예: `https://도메인/assets/og-hwangso.jpg`)
+  (예: `https://도메인/assets/og-hwangso-20261218.jpg?v=20261218`)
 - `og:url` 추가 (현재 없음), `link rel="canonical"` 추가
 - 실제 도메인으로 접속해 카카오톡 공유 미리보기 확인
 

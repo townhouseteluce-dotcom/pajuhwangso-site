@@ -180,3 +180,6 @@
 @media (max-width: 560px) {
   .blog-cta-actions .btn { flex: 1 1 100%; }
 }
+.blog-figure { margin: 24px 0; }
+.blog-figure img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.blog-figure figcaption { margin-top: 8px; font-size: .8rem; color: var(--muted); line-height: 1.7; }

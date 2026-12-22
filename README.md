@@ -11,6 +11,9 @@
 | `assets/main.js` | 헤더 스크롤·모바일 메뉴·등장 애니메이션·방문예약 폼(문자 보내기) |
 | `assets/hero-video.mp4` | 히어로 시네마틱 루프 영상 (실사 사진 3컷, 1440×810, 15.5초, 무음) |
 | `assets/hero-video-poster.jpg` | 히어로 영상 포스터 (1280×720) |
+| `assets/video/hwangso-36-jeonseol.mp4` | 2026.12.15 드라이브 최신 홍보영상 — 36평 전세형 (720×1280 세로, 21초, 무음, 3.9MB) |
+| `assets/video/hwangso-54-lineup.mp4` | 2026.12.15 드라이브 최신 홍보영상 — 54평 라인업형 (720×1280 세로, 20.5초, 무음, 4.5MB) |
+| `assets/video/*-poster.jpg` | 위 두 홍보영상 포스터 (720×1280, 프레임 추출) |
 | `assets/hero-sunset.jpg` / `hero-house.jpg` | 히어로·OG용 실사 (노을 진 골목 / 완공 주택) |
 | `assets/aerial-village.jpg` | 항공 사진 (실사, 1600×1200) — **옆 현장 여부 확인 필요** |
 | `assets/aerial-hero.jpg` | (삭제) 히어로 항공 크롭 — 옆 현장 사진으로 확인되어 제거 |

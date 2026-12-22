@@ -883,7 +883,18 @@ html.rsv-lock, body.rsv-lock{overflow:hidden}
 .rsv-hwangso .rsv-foot button{color:#b9b19d}
 
 /* ===== 2026-12-22 주변 명소 · 개발 호재 · 최신 영상 ===== */
-.local-videos--lead .shorts-grid{grid-template-columns:minmax(0,320px)}
+.local-videos--lead .shorts-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+/* 연출컷 갤러리 (2026-12-22) */
+.concept-grid{columns:3;column-gap:14px}
+.concept-item{break-inside:avoid;-webkit-column-break-inside:avoid;page-break-inside:avoid;margin:0 0 14px;position:relative;overflow:hidden;background:#eae2d2;border-radius:2px;border:1px solid rgba(27,33,28,.08)}
+.concept-item img{display:block;width:100%;height:auto;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.concept-item:hover img{transform:scale(1.03)}
+.concept-item figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;font-size:.78rem;line-height:1.45;color:#fff;background:linear-gradient(180deg,rgba(8,20,14,0),rgba(8,20,14,.82))}
+.concept-tag{display:inline-block;margin-right:6px;padding:2px 7px;border-radius:2px;font-size:.64rem;letter-spacing:.04em;font-weight:600;background:rgba(184,145,79,.92);color:#141f16}
+.concept-note{margin-top:16px;padding:13px 16px;font-size:.8rem;line-height:1.7;color:var(--ink-2,#2f3a30);background:rgba(184,145,79,.1);border:1px solid rgba(184,145,79,.35);border-radius:2px}
+.concept-note b{color:var(--forest);font-weight:700}
+@media (max-width:900px){.concept-grid{columns:2;column-gap:10px}.concept-item{margin-bottom:10px}}
+@media (max-width:400px){.concept-grid{columns:1}.concept-item{margin-bottom:10px}}
 .spots{margin-top:56px;padding-top:44px;border-top:1px solid var(--line)}
 .spots-head{max-width:720px;margin-bottom:22px}
 .spots-title{font-family:var(--serif);font-size:clamp(1.25rem,2.4vw,1.7rem);line-height:1.38;letter-spacing:-.01em;color:var(--forest);margin:8px 0 8px}

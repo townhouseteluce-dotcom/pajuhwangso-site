@@ -881,3 +881,16 @@ html.rsv-lock, body.rsv-lock{overflow:hidden}
 .rsv-hwangso .rsv-note{color:#a7a08c}
 .rsv-hwangso .rsv-foot{border-top:1px solid rgba(255,255,255,.12)}
 .rsv-hwangso .rsv-foot button{color:#b9b19d}
+
+/* ===== 2026-12-22 주변 명소 · 개발 호재 · 최신 영상 ===== */
+.local-videos--lead .shorts-grid{grid-template-columns:minmax(0,320px)}
+.spots{margin-top:56px;padding-top:44px;border-top:1px solid var(--line)}
+.spots-head{max-width:720px;margin-bottom:22px}
+.spots-title{font-family:var(--serif);font-size:clamp(1.25rem,2.4vw,1.7rem);line-height:1.38;letter-spacing:-.01em;color:var(--forest);margin:8px 0 8px}
+.spots-lead{font-size:.9rem;line-height:1.8;color:var(--muted)}
+.spots-note{margin-top:14px;font-size:.74rem;line-height:1.6;color:var(--muted)}
+.growth-src{margin-top:8px;font-size:.72rem;color:var(--muted)}
+.growth-note{margin-top:16px;font-size:.78rem;line-height:1.7;color:var(--muted)}
+@media(max-width:640px){
+  .spots{margin-top:42px;padding-top:34px}
+}

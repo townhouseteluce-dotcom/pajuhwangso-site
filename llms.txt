@@ -59,3 +59,18 @@
 ## 안내
 
 - 가격과 잔여 세대는 시점에 따라 달라집니다. 이 문서의 수치는 2026-12-22 갱신 기준이며, 계약 전 상담으로 확인해야 합니다.
+
+## 블로그·소식 (/blog/)
+
+- [파주 황소바위마을 블로그·소식](https://pajuhwangso.co.kr/blog/): 위전리 생활권·주변 명소·파주 개발 호재·타운하우스 실거주 정보
+- [첫 시드 글 — 파주 위전리 생활권·주변 명소와 2026 파주 6대 개발 호재 총정리](https://pajuhwangso.co.kr/blog/paju-wijeon-growth-spots-2026/): 파주 위전리 생활권, 조인폴리아·부루구루·해브펀 카페베이커리·해브펀 캠핑어라운드·월롱체육공원·영도초등학교, 파주 024번 버스, 2026 파주 6대 개발 호재(캠프 에드워즈·파주JC·파주 평화경제특구·위전~영태 도로·파주메디컬클러스터 조선대병원·캠프 스탠턴) 총정리
+- [블로그 태그 전체](https://pajuhwangso.co.kr/blog/tags/): 주제별 태그 허브
+- [파주타운하우스 태그 글](https://pajuhwangso.co.kr/blog/tag/paju-townhouse/): 파주시 월롱면 황소바위마을과 파주 타운하우스·전원주택의 생활권·가격·개발 호재를 정리한 블로그 글입니다.
+- [위전리 태그 글](https://pajuhwangso.co.kr/blog/tag/wijeon-ri/): 파주시 월롱면 위전리 생활권과 주변 명소·교통·개발 호재를 정리한 블로그 글입니다.
+- [조인폴리아 태그 글](https://pajuhwangso.co.kr/blog/tag/joinfolia/): 황소바위마을 인근 조인폴리아(정글가든)와 주변 가든센터·생활권을 정리한 블로그 글입니다.
+- [해브펀카페 태그 글](https://pajuhwangso.co.kr/blog/tag/havefun-cafe/): 월롱면 위전리 해브펀 카페베이커리·해브펀 캠핑어라운드와 주변 나들이 정보를 정리한 블로그 글입니다.
+- [캠프에드워즈 태그 글](https://pajuhwangso.co.kr/blog/tag/camp-edwards/): 월롱면 영태리 캠프 에드워즈 도시개발 등 파주 개발 호재를 정리한 블로그 글입니다.
+- [파주평화경제특구 태그 글](https://pajuhwangso.co.kr/blog/tag/peace-economy-zone/): 파주 평화경제특구 1호 추진과 파주JC·위전~영태 도로 등 파주 개발 호재를 정리한 블로그 글입니다.
+
+- 블로그 글에는 핵심 태그 4~6개와 BlogPosting 구조화데이터가 연결되어 있습니다.
+

@@ -8,3 +8,4 @@ User-agent: Googlebot
 Allow: /
 
 Sitemap: https://pajuhwangso.co.kr/sitemap.xml
+# 블로그·태그 페이지 포함 (Allow: /)

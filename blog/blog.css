@@ -183,3 +183,11 @@
 .blog-figure { margin: 24px 0; }
 .blog-figure img { display: block; width: 100%; height: auto; border-radius: 6px; }
 .blog-figure figcaption { margin-top: 8px; font-size: .8rem; color: var(--muted); line-height: 1.7; }
+
+/* ---------- factbox / disclaimer ---------- */
+.blog-body .factbox { margin: 22px 0 8px; padding: 20px 22px; border: 1px solid var(--line); border-left: 3px solid var(--gold); background: var(--cream); }
+.blog-body .factbox-title { font-family: var(--serif); font-weight: 700; font-size: 1rem; line-height: 1.5; letter-spacing: -.01em; color: var(--forest); margin: 0 0 10px; }
+.blog-body .factbox ul { margin: 0; padding-left: 18px; }
+.blog-body .factbox li { font-size: .9rem; line-height: 1.85; color: var(--ink-2); margin: 4px 0; }
+.blog-body .factbox li strong { color: var(--forest); }
+.blog-body .disclaimer { font-size: .8rem; color: var(--muted); line-height: 1.8; margin-top: 16px; }

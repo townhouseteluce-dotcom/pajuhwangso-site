@@ -381,6 +381,97 @@ table.price-table .is-pick{background:#fbf5e8}
   "publisher": { "@type": "Organization", "name": "파주 황소바위마을", "url": "https://pajuhwangso.co.kr/" }
 }
 </script>
+<style id="hrx-style">
+.hrx{--hx-bg:#f8f4ea;--hx-bg2:#f1e9d9;--hx-card:#ffffff;--hx-soft:#f3ecdf;--hx-line:#e5ddcd;--hx-ink:#1b211c;--hx-sub:#565c52;--hx-accent:#8c6a2f;--hx-btn:linear-gradient(180deg,#d3b072,#b8914f);--hx-on-btn:#182518;--hx-input:#ffffff;--hx-input-ink:#1b211c;--hx-r:2px;--hx-shadow:0 18px 36px -24px rgba(16,37,27,.3);--hx-serif:"Noto Serif CJK KR","Noto Serif KR","Nanum Myeongjo","Batang",Georgia,serif;--hx-sans:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",Arial,sans-serif}
+/* ===== HRX 2026-12-24 : 10초 미니 계산기 · A vs B 정직 비교표 (scoped) ===== */
+.hrx{position:relative;padding:clamp(48px,6.4vw,88px) 0;border-top:1px solid var(--hx-line);background:var(--hx-bg);color:var(--hx-ink);font-family:var(--hx-sans);font-size:16px;line-height:1.62;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:break-word;text-align:left;-webkit-text-size-adjust:100%}
+.hrx *,.hrx *::before,.hrx *::after{box-sizing:border-box}
+.hrx.hrx-alt{background:var(--hx-bg2,var(--hx-soft))}
+.hrx-wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 clamp(16px,4vw,20px)}
+.hrx-head{max-width:780px;margin:0 0 clamp(20px,2.8vw,30px)}
+.hrx-eyebrow{display:block;margin:0 0 10px;font-family:var(--hx-sans);font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;line-height:1.4;color:var(--hx-accent)}
+.hrx-title{margin:0;padding:0;font-family:var(--hx-serif);font-size:clamp(23px,3.3vw,36px);font-weight:700;line-height:1.3;letter-spacing:-.03em;color:var(--hx-ink);word-break:keep-all}
+.hrx-title em{font-style:normal;color:var(--hx-accent)}
+.hrx-lead{margin:12px 0 0;font-size:clamp(13.5px,1.4vw,15.5px);line-height:1.72;color:var(--hx-sub)}
+.hrx-lead b{color:var(--hx-ink);font-weight:700}
+
+/* ---- calculator ---- */
+.hrx-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--hx-card);border:1px solid var(--hx-line);border-radius:var(--hx-r);overflow:hidden;box-shadow:var(--hx-shadow)}
+.hrx-fields{display:grid;gap:14px;align-content:start;padding:clamp(18px,2.4vw,28px);min-width:0}
+.hrx-field{min-width:0}
+.hrx-field>label{display:block;margin:0 0 6px;font-size:12.5px;font-weight:700;letter-spacing:.01em;line-height:1.5;color:var(--hx-sub)}
+.hrx-field>label span{font-weight:500;opacity:.9}
+.hrx-field input,.hrx-field select{display:block;width:100%;height:48px;margin:0;padding:0 12px;border:1px solid var(--hx-line);border-radius:10px;background:var(--hx-input);color:var(--hx-input-ink);font-family:inherit;font-size:16px;font-weight:600;line-height:1.2;letter-spacing:-.01em;-webkit-appearance:none;appearance:none}
+.hrx-field select{padding-right:34px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%239a9384' stroke-width='1.6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:12px 8px}
+.hrx-field input:focus,.hrx-field select:focus{outline:2px solid var(--hx-accent);outline-offset:1px;border-color:var(--hx-accent)}
+.hrx-hint{margin:5px 0 0;font-size:11.5px;line-height:1.5;color:var(--hx-sub);opacity:.88}
+.hrx-fixed{display:flex;flex-direction:column;gap:3px;padding:12px 14px;border:1px dashed var(--hx-line);border-radius:10px;background:var(--hx-soft)}
+.hrx-fixed span{font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--hx-sub);line-height:1.4}
+.hrx-fixed b{font-size:15px;font-weight:700;line-height:1.45;color:var(--hx-ink)}
+.hrx-out{display:flex;flex-direction:column;min-width:0;padding:clamp(18px,2.4vw,28px);background:var(--hx-soft);border-left:1px solid var(--hx-line)}
+.hrx-out-k{margin:0 0 6px;font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;line-height:1.4;color:var(--hx-accent)}
+.hrx-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--hx-line)}
+.hrx-row>span{flex:0 1 auto;font-size:13.5px;line-height:1.45;color:var(--hx-sub)}
+.hrx-row>span small{display:block;font-size:11px;font-weight:500;opacity:.88}
+.hrx-row>b{flex:0 0 auto;max-width:64%;text-align:right;font-size:15.5px;font-weight:700;line-height:1.4;color:var(--hx-ink);font-variant-numeric:tabular-nums}
+.hrx-row.hrx-main{align-items:flex-end;border-bottom:0;padding-top:12px}
+.hrx-row.hrx-main>span{font-size:13.5px;font-weight:700;color:var(--hx-ink)}
+.hrx-row.hrx-main>b{font-size:clamp(19px,2.2vw,24px);color:var(--hx-accent);letter-spacing:-.02em}
+.hrx-note{margin:4px 0 0;font-size:11.5px;line-height:1.65;color:var(--hx-sub)}
+.hrx-fine{margin:6px 0 0;font-size:11.5px;line-height:1.65;color:var(--hx-sub)}
+.hrx-btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:54px;margin-top:16px;padding:12px 16px;border:0;border-radius:12px;background:var(--hx-btn,var(--hx-accent));color:var(--hx-on-btn,#fff);font-family:inherit;font-size:15px;font-weight:700;line-height:1.35;letter-spacing:-.01em;text-align:center;white-space:normal;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:filter .15s ease,transform .15s ease}
+.hrx-btn:hover{filter:brightness(1.07)}
+.hrx-btn:active{transform:scale(.985)}
+.hrx-btn:focus-visible{outline:2px solid var(--hx-accent);outline-offset:3px}
+
+/* ---- A vs B table ---- */
+.hrx-box{background:var(--hx-card);border:1px solid var(--hx-line);border-radius:var(--hx-r);overflow:hidden;box-shadow:var(--hx-shadow)}
+.hrx-table{width:100%;margin:0;border-collapse:collapse;table-layout:fixed;font-family:var(--hx-sans);font-size:14px;line-height:1.62;letter-spacing:-.01em}
+.hrx-table th,.hrx-table td{padding:13px 14px;border-bottom:1px solid var(--hx-line);text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}
+.hrx-table tr:last-child th,.hrx-table tr:last-child td{border-bottom:0}
+.hrx-table thead th{padding-top:16px;padding-bottom:14px;background:var(--hx-soft);color:var(--hx-ink);font-family:var(--hx-serif);font-size:15.5px;font-weight:700;line-height:1.4;letter-spacing:-.02em}
+.hrx-table thead th:first-child{width:17%;font-family:var(--hx-sans);font-size:11px;font-weight:700;letter-spacing:.14em;color:var(--hx-sub)}
+.hrx-table thead th.hrx-colA,.hrx-table thead th.hrx-colB{width:41.5%}
+.hrx-table thead th.hrx-colA{border-left:1px solid var(--hx-line)}
+.hrx-table thead th.hrx-colB{border-left:1px solid var(--hx-line)}
+.hrx-table thead th small{display:block;margin-top:3px;font-family:var(--hx-sans);font-size:11.5px;font-weight:600;letter-spacing:0;line-height:1.45;color:var(--hx-accent)}
+.hrx-table tbody th{font-size:12.5px;font-weight:700;line-height:1.5;color:var(--hx-sub)}
+.hrx-table tbody td{font-size:14px;color:var(--hx-ink)}
+.hrx-table tbody td+td{border-left:1px solid var(--hx-line)}
+.hrx-table tbody td b{font-weight:700;color:var(--hx-ink)}
+.hrx-table tbody td .hrx-price{display:block;margin-bottom:2px;font-size:15px;font-weight:700;letter-spacing:-.02em;color:var(--hx-accent)}
+.hrx-vs-fine{margin:12px 0 0;font-size:11.5px;line-height:1.7;color:var(--hx-sub)}
+
+/* ---- reserve anchor + footer link ---- */
+.hrx-anchor{display:block;height:0;overflow:hidden;scroll-margin-top:96px}
+.hrx-biz{margin:0;padding:14px 16px 0;text-align:center;font-size:11px;line-height:1.6;letter-spacing:.01em;opacity:.62}
+.hrx-biz a{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+
+@media (max-width:760px){
+  .hrx-card{grid-template-columns:minmax(0,1fr)}
+  .hrx-out{border-left:0;border-top:1px solid var(--hx-line)}
+}
+@media (max-width:700px){
+  .hrx-wrap{padding:0 16px}
+  .hrx-table{font-size:12.5px}
+  .hrx-table th,.hrx-table td{padding:10px 8px}
+  .hrx-table thead th{font-size:13px;padding-top:12px;padding-bottom:11px}
+  .hrx-table thead th:first-child{width:58px;font-size:10px;letter-spacing:.04em}
+  .hrx-table thead th.hrx-colA,.hrx-table thead th.hrx-colB{width:auto}
+  .hrx-table thead th small{font-size:10.5px}
+  .hrx-table tbody th{font-size:11px}
+  .hrx-table tbody td{font-size:12.5px}
+  .hrx-table tbody td .hrx-price{font-size:13px}
+  .hrx-row>span{font-size:13px}
+  .hrx-row>b{font-size:14.5px}
+  .hrx-row.hrx-main>b{font-size:20px}
+}
+@media (max-width:400px){
+  .hrx-table th,.hrx-table td{padding:9px 7px}
+  .hrx-table thead th:first-child{width:52px}
+}
+
+</style>
 </head>
 <body>
 
@@ -1216,6 +1307,93 @@ table.price-table .is-pick{background:#fbf5e8}
   </div>
 </section>
 
+<!-- ===== HRX 2026-12-24 : 10초 미니 계산기 ===== -->
+<section class="hrx hrx-calc" id="hrx-calc" data-options='[{"l":"54평 매매 · 6억 9,000만 원","p":69000},{"l":"36평 매매 · 4억 9,000만 원","p":49000},{"l":"36평 전세 · 3억 5,000만 원 (2년 살아보고 결정)","p":35000,"tax":false}]' data-fine="※ 땅·건물 포함 금액입니다. 36평 전세는 2년 살아보고 결정(월세 불가)이며, 전세는 취득세 대상이 아닙니다. 54평·36평 모두 완공 세대로 실물 확인 후 상담하실 수 있습니다." data-lease="임대차(전세) 계약이라 취득세 대상이 아닙니다">
+  <div class="hrx-wrap">
+    <div class="hrx-head">
+      <span class="hrx-eyebrow">10-Second Calculator</span>
+      <h2 class="hrx-title">10초 <em>실입주금·대출·취등록세</em> 미니 계산기</h2>
+      <p class="hrx-lead">평형과 거래 유형을 고르고 보유 현금만 입력해 보세요. <b>표시 금액</b> 기준으로 예상 대출액·취등록세·월 원리금 상환액을 바로 계산해 드립니다.</p>
+    </div>
+    <div class="hrx-card">
+      <div class="hrx-fields">
+        <div class="hrx-field">
+          <label for="hrxType">기준 평형·거래</label>
+          <select id="hrxType">
+            <option value="0" selected>54평 매매 · 6억 9,000만 원</option>
+            <option value="1">36평 매매 · 4억 9,000만 원</option>
+            <option value="2">36평 전세 · 3억 5,000만 원 (2년 살아보고 결정)</option>
+          </select>
+        </div>
+        <div class="hrx-field">
+          <label for="hrxCash">보유 현금 <span>(만 원)</span></label>
+          <input id="hrxCash" type="number" inputmode="numeric" min="0" step="100" value="10000" autocomplete="off">
+          <p class="hrx-hint">만 원 단위로 입력 · 예: 1억 원 = 10000</p>
+        </div>
+        <div class="hrx-field">
+          <label for="hrxRate">예상 대출 금리 <span>(연 %)</span></label>
+          <input id="hrxRate" type="number" inputmode="decimal" min="0" max="20" step="0.1" value="4.0" autocomplete="off">
+        </div>
+        <div class="hrx-field">
+          <label for="hrxTerm">상환 기간</label>
+          <select id="hrxTerm">
+            <option value="10">10년</option>
+            <option value="15">15년</option>
+            <option value="20">20년</option>
+            <option value="30" selected>30년</option>
+            <option value="40">40년</option>
+          </select>
+        </div>
+      </div>
+      <div class="hrx-out" aria-live="polite">
+        <p class="hrx-out-k">예상 결과</p>
+        <div class="hrx-row"><span>기준 금액</span><b id="hrxPrice">6억 9,000만 원</b></div>
+        <div class="hrx-row"><span>예상 대출액</span><b id="hrxLoan">약 5억 9,000만 원</b></div>
+        <div class="hrx-row"><span>예상 취등록세<small id="hrxTaxSmall">1주택 기준 간이 1.1%</small></span><b id="hrxTax">약 759만 원</b></div>
+        <div class="hrx-row hrx-main"><span>예상 월 원리금 상환액</span><b id="hrxPay">약 282만 원</b></div>
+        <p class="hrx-note" id="hrxPayNote">30년 · 연 4.0% 원리금균등 기준</p>
+        <p class="hrx-note" id="hrxTaxNote">취득가액의 1.1%로 계산 · 감면·중과·보유 주택 수에 따라 달라질 수 있습니다.</p>
+        <p class="hrx-note">※ 간이 추정치, 실제 세율·한도는 조건별 상이</p>
+        <p class="hrx-fine" id="hrxFine">※ 땅·건물 포함 금액입니다. 36평 전세는 2년 살아보고 결정(월세 불가)이며, 전세는 취득세 대상이 아닙니다. 54평·36평 모두 완공 세대로 실물 확인 후 상담하실 수 있습니다.</p>
+        <button type="button" class="hrx-btn" id="hrxGo">방문 시 정확한 자금표·금융 조건 상담 <span aria-hidden="true">→</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HRX 2026-12-24 : A vs B 정직 비교표 ===== -->
+<section class="hrx hrx-alt hrx-vs" id="hrx-vs">
+  <div class="hrx-wrap">
+    <div class="hrx-head">
+      <span class="hrx-eyebrow">A vs B · 정직 비교</span>
+      <h2 class="hrx-title">36평 전세 <em>vs</em> 54평 매매</h2>
+      <p class="hrx-lead">전세로 먼저 살아보고 결정할지, 처음부터 넓은 집을 내 집으로 가질지. 같은 단지, 두 선택을 비교했습니다.</p>
+    </div>
+    <div class="hrx-box">
+      <table class="hrx-table" aria-label="황소바위마을 36평 전세와 54평 매매 비교표">
+        <thead>
+          <tr>
+            <th scope="col">구분</th>
+            <th scope="col" class="hrx-colA">36평 전세<small>3억 5,000만 원 · 2년 살아보고 결정</small></th>
+            <th scope="col" class="hrx-colB">54평 매매<small>6억 9,000만 원 · 땅·건물 포함</small></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">금액</th><td><span class="hrx-price">3억 5,000만 원</span>전세 (월세 불가)</td><td><span class="hrx-price">6억 9,000만 원</span>매매 · 땅·건물 포함</td></tr>
+          <tr><th scope="row">계약 형태</th><td>임대차(전세) 2년 후 매매 여부 결정</td><td>소유권 취득</td></tr>
+          <tr><th scope="row">공간</th><td>실속형 · 네 가족이 생활하기 좋은 평형</td><td>1~3층 + 다락 설계 · 대형 평형</td></tr>
+          <tr><th scope="row">취득세</th><td>임대차 계약이라 취득세 대상 아님</td><td>매매 취득세 별도 — 지원 여부·조건은 상담</td></tr>
+          <tr><th scope="row">마감</th><td>도배·벽지·싱크대 등 마감 조정 가능</td><td>도배·벽지·싱크대 등 마감 조정 가능</td></tr>
+          <tr><th scope="row">입주</th><td>완공 세대 · 실물 직접 확인</td><td>완공 세대 · 실물 직접 확인</td></tr>
+          <tr><th scope="row">이런 분께</th><td><b>전세로 먼저 살아보고 매매를 정하고 싶은 분</b></td><td><b>처음부터 넓은 집을 내 집으로 원하는 분</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="hrx-vs-fine">※ 36평 매매가는 4억 9,000만 원입니다. 110세대 규모 단지에 70세대 이상이 입주해 있으며, 방문은 100% 사전예약제로 운영합니다.</p>
+  </div>
+</section>
+<div id="reserve" class="hrx-anchor" aria-hidden="true"></div>
+
 <!-- ===================== VISIT ===================== -->
 <section class="sec sec-cream" id="visit">
   <div class="wrap">
@@ -1224,6 +1402,7 @@ table.price-table .is-pick{background:#fbf5e8}
       <h2 class="sec-title">오시는 길 &amp; 방문 상담</h2>
       <p class="sec-lead"><strong>100% 사전예약제</strong>로 운영합니다. 방문 전 전화·톡톡으로 시간을 예약해 주시면 단지와 샘플하우스를 함께 안내해 드립니다.</p>
       <p class="sec-lead"><b>홈페이지 사전 방문예약 고객님께 별도 특별 혜택을 안내해 드립니다.</b></p>
+      <p class="sec-lead">예약 확인 시 평형별 자금표·현장 방문 체크리스트를 함께 안내해 드립니다.</p>
     </div>
 
     <div class="visit">
@@ -1370,6 +1549,7 @@ table.price-table .is-pick{background:#fbf5e8}
       <p class="foot-copy">© 파주 황소바위마을. All rights reserved.</p>
     </div>
   </div>
+  <p class="hrx-biz"><a href="https://townhouseteluce-dotcom.github.io/marketing-event/" target="_blank" rel="noopener">분양 마케팅·홈페이지 문의 →</a></p>
 </footer>
 
 <!-- 모바일 하단 고정 CTA -->
@@ -1448,5 +1628,71 @@ table.price-table .is-pick{background:#fbf5e8}
 </script>
 
 <script src="assets/main.js?v=20261218a"></script>
+<script id="hrx-script">
+(function () {
+  var root = document.getElementById('hrx-calc');
+  if (!root) return;
+  var opts = [];
+  try { opts = JSON.parse(root.getAttribute('data-options') || '[]'); } catch (e) { opts = []; }
+  if (!opts.length) return;
+  function $(id) { return document.getElementById(id); }
+  var typeSel = $('hrxType'), cashEl = $('hrxCash'), rateEl = $('hrxRate'), termEl = $('hrxTerm');
+  var outPrice = $('hrxPrice'), outLoan = $('hrxLoan'), outTax = $('hrxTax'), outPay = $('hrxPay');
+  var outPayNote = $('hrxPayNote'), outTaxNote = $('hrxTaxNote'), outTaxSmall = $('hrxTaxSmall');
+  var leaseText = root.getAttribute('data-lease') || '임대차 계약이라 취득세 대상이 아닙니다';
+  var fine = root.getAttribute('data-fine') || '';
+  var outFine = $('hrxFine');
+  if (outFine) outFine.textContent = fine;
+
+  function won(m) {
+    m = Math.round(m || 0);
+    if (m <= 0) return '0원';
+    var e = Math.floor(m / 10000), r = m % 10000, s = '';
+    if (e > 0) s += e.toLocaleString('ko-KR') + '억 ';
+    if (r > 0) s += r.toLocaleString('ko-KR') + '만 ';
+    return (s + '원').replace(/\s+/g, ' ').trim();
+  }
+  function calc() {
+    var o = opts[typeSel ? typeSel.selectedIndex : 0] || opts[0];
+    var price = Number(o.p) || 0;
+    var taxOn = o.tax !== false;
+    var cash = Math.max(0, parseFloat(cashEl && cashEl.value) || 0);
+    var rate = Math.max(0, parseFloat(rateEl && rateEl.value) || 0);
+    var years = parseInt(termEl && termEl.value, 10) || 30;
+    var loan = Math.max(0, price - cash);
+    var tax = price * 0.011;
+    var n = years * 12, mr = rate / 100 / 12, pay = 0;
+    if (loan > 0) {
+      pay = mr > 0 ? loan * mr * Math.pow(1 + mr, n) / (Math.pow(1 + mr, n) - 1) : loan / n;
+    }
+    if (outPrice) outPrice.textContent = won(price);
+    if (outLoan) outLoan.textContent = loan > 0 ? '약 ' + won(loan) : '없음 (보유 현금으로 충당)';
+    if (taxOn) {
+      if (outTax) outTax.textContent = '약 ' + won(tax);
+      if (outTaxSmall) outTaxSmall.textContent = '1주택 기준 간이 1.1%';
+      if (outTaxNote) outTaxNote.textContent = '취득가액의 1.1%로 계산 · 감면·중과·보유 주택 수에 따라 달라질 수 있습니다.';
+    } else {
+      if (outTax) outTax.textContent = '해당 없음';
+      if (outTaxSmall) outTaxSmall.textContent = '임대차 계약 · 취득세 대상 아님';
+      if (outTaxNote) outTaxNote.textContent = leaseText + ' · 매매로 취득 시 간이 1.1% ≈ ' + won(tax);
+    }
+    if (outPay) outPay.textContent = loan > 0 ? '약 ' + won(pay) : '0원';
+    if (outPayNote) outPayNote.textContent = years + '년 · 연 ' + (Math.round(rate * 10) / 10).toFixed(1) + '% 원리금균등 기준' + (loan <= 0 ? ' · 대출 없음' : '');
+  }
+  [typeSel, cashEl, rateEl, termEl].forEach(function (el) {
+    if (el) { el.addEventListener('input', calc); el.addEventListener('change', calc); }
+  });
+  calc();
+  var go = document.getElementById('hrxGo');
+  if (go) {
+    go.addEventListener('click', function () {
+      var t = document.getElementById('reserve');
+      if (!t) return;
+      try { t.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { location.hash = '#reserve'; }
+    });
+  }
+})();
+
+</script>
 </body>
 </html>

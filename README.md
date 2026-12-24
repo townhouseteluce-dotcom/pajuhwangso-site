@@ -24,7 +24,7 @@
 | `assets/office-wayfinding.jpg` | 진입로 안내 간판 (실사, 1400×974) |
 | `assets/design-example-a/b/c.jpg` | 주택 외관 이미지 — **실제 시공 사진이 아닌 AI 렌더링** |
 | `assets/emblem.png`, `emblem-gold.png`, `favicon.png` | 엠블럼(원본·금색 단색·파비콘) |
-| `assets/og-hwangso-20261218.jpg` | 카카오톡·SNS 공유 이미지 (1200×630) — 12-18 최신 실사 외관 + 전세 3억 5천·110세대 완성 단지 |
+| `assets/og-hwangso-20261218.jpg` | 카카오톡·SNS 공유 이미지 (1200×630) — 12-18 최신 실사 외관 + 전세 3억 5천·월롱면 전원주택 단지 |
 
 ## 로컬에서 보기
 
@@ -55,7 +55,7 @@ python3 -m http.server 8000
 |---|---|---|
 | 상담 전화 | `index.html` — `tel:+821048257879`, `sms:+821048257879`, 표시 텍스트 `010-4825-7879` (헤더·히어로·오시는 길·푸터·하단바 5곳), `assets/main.js` — `PHONE` 상수 | 010-4825-7879 |
 | 가격 | `index.html` — `.hero-prices`, `.price-grid`, `#fType` 옵션 | 24평 3억대~ / 36평 전세 3억 5,000만·매매 4억 9,000만 / 54평 6억 9,000만 |
-| 세대수 | 히어로 문단, `.strip`, `.spec-grid`, 푸터 | 110세대 · 70세대 이상 입주 |
+| 단지 구성 | 히어로 문단, `.strip`, `.spec-grid`, 푸터 | 24평/36평 전세·매매/54평 · 월롱면 전원주택 단지 |
 | 주소 | 히어로·오시는 길·푸터·지도 링크 | 경기도 파주시 월롱면 황소바위길 406-1 |
 | 색상 | `assets/style.css` 상단 `:root` 변수 | `--forest #10251b`, `--gold #b8914f`, `--ivory #f8f4ea` |
 

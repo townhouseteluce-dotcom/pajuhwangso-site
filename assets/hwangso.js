@@ -447,4 +447,107 @@
     if (location.search.indexOf('nopop') > -1) return;
     if (!hidden()) openPop();
   })();
+
+  /* ---------- 메인 초간편 관심고객등록·방문예약 폼 (문자 예약 연결) ---------- */
+  (function(){
+    var btn = document.getElementById('qfSmsBtn');
+    if (!btn) return;
+    var nameEl = document.getElementById('qf-name');
+    var phoneEl = document.getElementById('qf-phone');
+    var dateEl = document.getElementById('qf-date');
+    var msgEl = document.getElementById('qf-msg');
+    var errEl = document.getElementById('qfErr');
+    var copyBtn = document.getElementById('qfCopy');
+    var copyOk = document.getElementById('qfCopyOk');
+    var WEEK = ['일','월','화','수','목','금','토'];
+
+    function pad(n){ return n < 10 ? '0' + n : '' + n; }
+    function ymd(d){ return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+    if (dateEl){
+      try {
+        var t0 = new Date(); t0.setHours(0,0,0,0);
+        dateEl.min = ymd(t0);
+      } catch(e){}
+    }
+    function dateLabel(v){
+      if (!v) return '미정 (상담 후 조율)';
+      var p = v.split('-');
+      if (p.length !== 3) return v;
+      var d = new Date(parseInt(p[0],10), parseInt(p[1],10) - 1, parseInt(p[2],10));
+      if (isNaN(d.getTime())) return v;
+      return d.getFullYear() + '년 ' + (d.getMonth() + 1) + '월 ' + d.getDate() + '일 (' + WEEK[d.getDay()] + ')';
+    }
+    function buildText(){
+      var name = (nameEl && nameEl.value.trim()) || '';
+      var phone = (phoneEl && phoneEl.value.trim()) || '';
+      var memo = (msgEl && msgEl.value.trim()) || '';
+      var lines = [
+        '[황소바위마을 관심고객 등록·방문예약]',
+        '현장: 파주 월롱면 황소바위마을 (황소바위길 406-1)',
+        '성함: ' + (name || '(미입력)'),
+        '연락처: ' + (phone || '(미입력)'),
+        '방문 희망일: ' + dateLabel(dateEl ? dateEl.value : '')
+      ];
+      if (memo) lines.push('간단 문의: ' + memo);
+      lines.push('100% 사전예약제 · 방문 전 꼭 연락 부탁드립니다.');
+      return lines.join('\n');
+    }
+    function sync(){
+      btn.setAttribute('href', 'sms:' + PHONE_TEL + (isIOS ? '&' : '?') + 'body=' + encodeURIComponent(buildText()));
+    }
+    function mark(el, on){ if (el) el.style.borderColor = on ? '#E08A63' : ''; }
+    function validate(){
+      var noName = !nameEl.value.trim();
+      var badPhone = !/^[0-9+\-\s()]{8,}$/.test(phoneEl.value.trim());
+      mark(nameEl, noName);
+      mark(phoneEl, badPhone);
+      if (errEl){
+        if (noName || badPhone){
+          errEl.textContent = noName ? '성함을 입력해 주세요.' : '연락처를 010-0000-0000 형식으로 확인해 주세요.';
+          errEl.classList.add('on');
+        } else {
+          errEl.classList.remove('on');
+        }
+      }
+      return !(noName || badPhone);
+    }
+    [nameEl, phoneEl, dateEl, msgEl].forEach(function(el){
+      if (!el) return;
+      el.addEventListener('input', function(){ sync(); if (el.style.borderColor) validate(); });
+      el.addEventListener('change', sync);
+    });
+    btn.addEventListener('click', function(e){
+      sync();
+      if (!validate()){
+        e.preventDefault();
+        (nameEl.value.trim() ? phoneEl : nameEl).focus();
+      }
+    });
+    if (copyBtn){
+      copyBtn.addEventListener('click', function(){
+        var text = buildText();
+        function done(){
+          if (!copyOk) return;
+          copyOk.classList.add('on');
+          setTimeout(function(){ copyOk.classList.remove('on'); }, 2200);
+        }
+        function fallback(){
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); done(); }
+          catch(err){ alert('복사가 지원되지 않는 환경입니다. 내용을 길게 눌러 복사해 주세요.'); }
+          document.body.removeChild(ta);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(text).then(done, fallback);
+        } else { fallback(); }
+      });
+    }
+    sync();
+  })();
+
 })();

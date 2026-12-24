@@ -125,7 +125,7 @@
       if (!frame || !id || frame.querySelector('iframe')) return;
       var ifr = document.createElement('iframe');
       ifr.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1&modestbranding=1';
-      ifr.title = btn.getAttribute('aria-label') || '텔루체 현장 영상';
+      ifr.title = btn.getAttribute('aria-label') || '황소바위마을 현장 영상';
       ifr.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
       ifr.setAttribute('allowfullscreen', '');
       frame.appendChild(ifr);

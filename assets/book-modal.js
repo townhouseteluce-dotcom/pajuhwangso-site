@@ -26,7 +26,7 @@
     '  <button class="bm-x" id="bookModalX" type="button" aria-label="방문 예약 닫기">' + ICON.close + '</button>',
     '  <span class="bm-badge">' + ICON.pin + '파주 황소바위마을 · 100% 사전예약제</span>',
     '  <h2 class="bm-title" id="bookModalTitle">방문 예약 — <em>문자 한 통이면 끝</em></h2>',
-    '  <p class="bm-desc" id="bookModalDesc"><b>파주시 월롱면 황소바위길 406-1.</b> 24평 3억 원대~ · 36평 전세 3.5억 / 매매 4.9억 · 54평 6.9억. <b>방문 전 꼭 연락해 주세요.</b></p>',
+    '  <p class="bm-desc" id="bookModalDesc"><b>파주시 월롱면 황소바위마을.</b> 24평 3억 원대~ · 36평 전세 3.5억 / 매매 4.9억 · 54평 6.9억. <b>방문 전 꼭 연락해 주세요.</b></p>',
     '  <div class="bm-form">',
     '    <div class="bm-row2">',
     '      <div class="field"><label for="bmName">성함 <span class="req">*</span></label><input id="bmName" type="text" autocomplete="name" placeholder="홍길동"></div>',
@@ -87,7 +87,7 @@
     var phone = (phoneEl.value || '').trim();
     return [
       '[황소바위마을 방문 예약]',
-      '현장: 파주시 월롱면 황소바위길 406-1 (황소바위마을)',
+      '현장: 파주시 월롱면 황소바위마을',
       '성함: ' + (name || '(미입력)'),
       '연락처: ' + (phone || '(미입력)'),
       '방문 희망일: ' + dateLabel(dateEl ? dateEl.value : ''),

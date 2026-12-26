@@ -166,7 +166,7 @@
     ];
     var m = msgEl ? msgEl.value.trim() : '';
     if (m) lines.push('문의 내용 : ' + m);
-    lines.push('', '주소 : 경기도 파주시 월롱면 황소바위길 406-1');
+    lines.push('', '주소 : 경기도 파주시 월롱면');
     return lines.join('\n');
   }
 

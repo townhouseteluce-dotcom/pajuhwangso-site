@@ -280,7 +280,7 @@
       var msgEl = document.getElementById('b-msg');
       var lines = [
         '[황소바위마을 방문 예약]',
-        '현장: 파주 월롱면 황소바위마을 (황소바위길 406-1)',
+        '현장: 파주 월롱면 황소바위마을',
         '방문 희망일: ' + label(selected),
         '희망 시간: ' + (selectedTime || '시간 협의'),
         '관심 평형: ' + document.getElementById('b-interest').value,
@@ -483,7 +483,7 @@
       var memo = (msgEl && msgEl.value.trim()) || '';
       var lines = [
         '[황소바위마을 관심고객 등록·방문예약]',
-        '현장: 파주 월롱면 황소바위마을 (황소바위길 406-1)',
+        '현장: 파주 월롱면 황소바위마을',
         '성함: ' + (name || '(미입력)'),
         '연락처: ' + (phone || '(미입력)'),
         '방문 희망일: ' + dateLabel(dateEl ? dateEl.value : '')

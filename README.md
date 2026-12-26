@@ -11,11 +11,11 @@
 | `assets/main.js` | 헤더 스크롤·모바일 메뉴·등장 애니메이션·방문예약 폼(문자 보내기) |
 | `assets/hero-video.mp4` | 히어로 시네마틱 루프 영상 (실사 사진 3컷, 1440×810, 15.5초, 무음) |
 | `assets/hero-video-poster.jpg` | 히어로 영상 포스터 (1280×720) |
-| `assets/video/hwangso-v2-price.mp4` | 2026.12.22 드라이브 홍보영상 v2 쇼츠1 — 전세 3억 5천만 원·36평 매매 4억 9천만 원 (720×1280 세로, 38초, 무음, 4.3MB) |
-| `assets/video/hwangso-v2-yard.mp4` | 2026.12.22 드라이브 홍보영상 v2 쇼츠2 — 넓은 마당·햇살 거실·테라스 정원 (720×1280 세로, 31초, 무음, 3.9MB) |
-| `assets/video/hwangso-v2-spots.mp4` | 2026.12.22 드라이브 홍보영상 v2 쇼츠3 — 조인폴리아·해브펀 카페 생활권·영도초·서울 40분대 역세권 (720×1280 세로, 24초, 무음, 3.0MB) |
-| `assets/video/hwangso-v2-growth.mp4` | 2026.12.22 드라이브 홍보영상 v2 쇼츠4 — 캠프 에드워즈·파주JC 호재·파주메디컬클러스터 (720×1280 세로, 18초, 무음, 2.4MB) |
-| `assets/video/hwangso-v2-*-poster.jpg` | 위 v2 쇼츠 4편 포스터 (720×1280, 드라이브 커버) |
+| `assets/video/hwangso-v3-36main-26s.mp4` | 2026.12.26 홍보영상 — 서울 40분대 역세권·강아지 마당 있는 36평 (720×1280 세로, 26초, 무음, 4.3MB) |
+| `assets/video/hwangso-v3-36main-34s.mp4` | 2026.12.26 홍보영상 — 전세 3억 5천·2년 살아보고 결정·강아지 36평 (720×1280 세로, 34초, 무음, 5.2MB) |
+| `assets/video/hwangso-v3-compare-16s.mp4` | 2026.12.26 비교 쇼츠 — 아파트 전세 vs 36평 전세 비교표 (720×1280 세로, 16초, 무음, 2.0MB) |
+| `assets/video/hwangso-v2-yard.mp4` | 2026.12.22 드라이브 홍보영상 v2 — 넓은 마당·햇살 거실·테라스 정원 (720×1280 세로, 31초, 무음, 3.9MB) |
+| `assets/video/hwangso-v2-yard-poster.jpg`, `hwangso-v3-*-poster.jpg` | 위 영상 4편 포스터 (720×1280) |
 | `assets/concept/hwang_01.jpg` ~ `hwang_10.jpg` | 2026.12.22 드라이브 연출컷 10장 (연출 이미지 고지 필수) |
 | `assets/hero-sunset.jpg` | 히어로·OG용 실사 (노을 진 골목) |
 | `assets/aerial-village.jpg` | 항공 사진 (실사, 1600×1200) — **옆 현장 여부 확인 필요** |

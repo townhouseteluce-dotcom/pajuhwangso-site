@@ -1,11 +1,14 @@
 User-agent: *
 Allow: /
+Disallow: /report/
 
 User-agent: Yeti
 Allow: /
+Disallow: /report/
 
 User-agent: Googlebot
 Allow: /
+Disallow: /report/
 
 Sitemap: https://pajuhwangso.co.kr/sitemap.xml
 # 블로그·태그 페이지 포함 (Allow: /)

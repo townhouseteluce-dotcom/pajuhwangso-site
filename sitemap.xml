@@ -38,15 +38,21 @@
   </url>
   <url>
     <loc>https://pajuhwangso.co.kr/blog/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pajuhwangso.co.kr/blog/tags/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pajuhwangso.co.kr/blog/paju-wollong-peace-zone-camp-edwards-2027/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://pajuhwangso.co.kr/blog/paju-hwangso-jeonse-options-2026/</loc>
@@ -80,7 +86,7 @@
   </url>
   <url>
     <loc>https://pajuhwangso.co.kr/blog/tag/paju-townhouse/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -122,19 +128,19 @@
   </url>
   <url>
     <loc>https://pajuhwangso.co.kr/blog/tag/camp-edwards/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://pajuhwangso.co.kr/blog/tag/peace-economy-zone/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://pajuhwangso.co.kr/blog/tag/paju-development/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -164,13 +170,13 @@
   </url>
   <url>
     <loc>https://pajuhwangso.co.kr/blog/tag/hwangso-village/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://pajuhwangso.co.kr/blog/tag/wollong-myeon/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
